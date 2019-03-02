@@ -10,7 +10,7 @@ npm i --save react-redux redux-saga \
 npm i --save-dev prettier prettier-eslint \
     eslint eslint-config-prettier eslint-config-standard \
     eslint-plugin-node eslint-plugin-prettier eslint-plugin-promise eslint-plugin-standard eslint-plugin-react \
-    @babel/core @babel/preset-env @babel/env @babel/preset-react babel-preset-env\
+    @babel/core @babel/preset-env @babel/env @babel/preset-react\
     babel-eslint babel-jest \
     babel-plugin-dynamic-import-node babel-plugin-transform-es2015-modules-commonjs \
     webpack-pwa-manifest next-workbox-webpack-plugin \
