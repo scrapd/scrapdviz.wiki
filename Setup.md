@@ -14,7 +14,7 @@ npm i --save-dev prettier prettier-eslint \
     @babel/core @babel/preset-env @babel/env @babel/preset-react\
     babel-eslint babel-jest \
     babel-plugin-dynamic-import-node babel-plugin-transform-es2015-modules-commonjs \
-    webpack-pwa-manifest next-workbox-webpack-plugin \
+    webpack-pwa-manifest next-workbox-webpack-plugin css-purify-webpack-loader\
     jest jest-enzyme enzyme enzyme-adapter-react-16 \
     redux-devtools-extension \
     npm-run-all
