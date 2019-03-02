@@ -3,7 +3,8 @@
 ```bash
 npm i --save react-redux redux-saga \
     @emotion/core @emotion/styled facepaint \
-    @zeit/next-css express lru-cache
+    @zeit/next-css express lru-cache \
+    next-redux-wrapper
 ```
 
 ```bash
