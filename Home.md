@@ -14,9 +14,9 @@ We want to provide them the ability to easily browse the data and effortlessly i
 
 * React
   * Next.js
-  * Visualization lib to be defined
 * Redux
 * Redux-saga
+* React-vis from Uber for the graphs
 * Enzyme
 * Jest
 
