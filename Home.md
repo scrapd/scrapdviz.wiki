@@ -22,4 +22,4 @@ We want to provide them the ability to easily browse the data and effortlessly i
 
 ## Deployment
 
-The dashboard will be deployed on [Now](https://zeit.co/now).
+The dashboard will be deployed on [Now](https://zeit.co/now) or GitHub pages.
