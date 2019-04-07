@@ -22,4 +22,22 @@ We want to provide them the ability to easily browse the data and effortlessly i
 
 ## Deployment
 
-The dashboard will be deployed on [Now](https://zeit.co/now) or GitHub pages.
+The dashboard will be deployed on GitHub pages. We considered [Now](https://zeit.co/now), but we were not eligible for the free tier.
+
+### Deploying with ghp-import
+
+[ghp-import](https://github.com/davisp/ghp-import) is a lightweight python wrapper around `git` to simplify the process of publishing a static website on GitHub pages.
+
+Prepare the site:
+
+```bash
+git clear
+npm i
+npm run dump
+```
+
+Publish the site:
+
+```bash
+ghp-import -n -c viz.scrapd.org -r upstream -m "Publish new version to GitHub pages" -p -f out
+```
