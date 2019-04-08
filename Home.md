@@ -39,5 +39,5 @@ npm run dump
 Publish the site:
 
 ```bash
-ghp-import -n -c viz.scrapd.org -r upstream -m "Publish new version to GitHub pages" -p -f out
+ghp-import -n -p -f -c viz.scrapd.org -r upstream -m "Publish $(git describe)" out
 ```
