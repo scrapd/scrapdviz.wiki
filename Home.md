@@ -36,6 +36,12 @@ npm i
 npm run dump
 ```
 
+Test it locally:
+
+```bash
+python3 -m http.server --directory out 8080
+```
+
 Publish the site:
 
 ```bash
