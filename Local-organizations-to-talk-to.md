@@ -1,6 +1,6 @@
 ## City bodies
 
-- [ ] The Pedestrian Advisory Council
+- [X] The Pedestrian Advisory Council
 - [ ] The Bicycle Advisory Council
 - [ ] City Council Mobility Committee
 - [ ] Urban Transportation Commission (UTC)
@@ -14,3 +14,4 @@
 - [ ] AURA
 - [ ] Walk Austin
 - [ ] Vision Zero ATX (the non-profit)
+- [ ] Bike Austin
