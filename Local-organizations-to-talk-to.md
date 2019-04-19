@@ -1,5 +1,6 @@
 ## City bodies
 
+- [ ] The Pedestrian Advisory Council
 - [ ] The Bicycle Advisory Council
 - [ ] City Council Mobility Committee
 - [ ] Urban Transportation Commission (UTC)
