@@ -6,8 +6,9 @@
 - [ ] Urban Transportation Commission (UTC)
 - [ ] Vision Zero Task Force
 - [ ] Multimodal Community Advisory Committee (MCAC)
+- [ ] Austin Police Department
 
-## Nonprofits
+## Non-profits
 
 - [ ] Farm&City
 - [ ] MoveATX
