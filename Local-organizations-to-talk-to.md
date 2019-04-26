@@ -16,3 +16,4 @@
 - [ ] Walk Austin
 - [ ] Vision Zero ATX (the non-profit)
 - [ ] Bike Austin
+- [ ] Smart Trips Austin
