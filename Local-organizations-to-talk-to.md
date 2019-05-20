@@ -4,7 +4,7 @@
 - [ ] The Bicycle Advisory Council
 - [ ] City Council Mobility Committee
 - [ ] Urban Transportation Commission (UTC)
-- [ ] Vision Zero Task Force
+- [X] Vision Zero Task Force
 - [ ] Multimodal Community Advisory Committee (MCAC)
 - [ ] Austin Police Department
 
@@ -13,7 +13,7 @@
 - [ ] Farm&City
 - [ ] MoveATX
 - [ ] AURA
-- [ ] Walk Austin
+- [X] Walk Austin
 - [ ] Vision Zero ATX (the non-profit)
 - [ ] Bike Austin
 - [ ] Smart Trips Austin
