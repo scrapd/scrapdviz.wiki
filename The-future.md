@@ -31,4 +31,4 @@ We should contact **ALL** cities and organizations in our list to:
     1. If we could pitch just 1 volunteer per state, that would already be fantastic.
     2. Maybe they can provided assistance or resources in another manner
 
-We should prepare an email template to simplify this process as well as ensure consistency between this initial communications. We will certainly learn a lot along the process, so we should plan it in small batches (for instances 5 cities at a time), and make the necessary adjustments to our templates before sending the next batch.
+We should prepare an email template to simplify this process as well as ensure consistency between these initial communications. We will certainly learn a lot along the process, so we should plan it in small batches (for instances 5 cities at a time), and make the necessary adjustments to our templates before sending the next batch.
